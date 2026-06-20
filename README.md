@@ -128,11 +128,11 @@ python main.py
 
 ```text
 === PRODUCTOS REGISTRADOS ===
-Parrillada de cuatro - Plato a la carta 
-Limonada - Bebida 
+Parrillada de cuatro - Plato a la carta - $35.00
+Limonada - Bebida - $3.00
 
 === CLIENTES REGISTRADOS ===
-John Quezada
+John Quezada (johnmena@correoo.com)
 
 ---
 
